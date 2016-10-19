@@ -12,6 +12,7 @@ $github->getGitIgnoreTemplates();
 ```php
 /**
  * @param string $templateName
+ * @return \stdObject
  */
 $github->getGitIgnoreTemplate('C');
 ```
@@ -20,6 +21,7 @@ $github->getGitIgnoreTemplate('C');
 ```php
 /**
  * @param string $markdownText
+ * @return string
  */
 $github->parseMarkdown($markdown);
 ```
