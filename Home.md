@@ -17,9 +17,15 @@ require_once 'vendor/autoload.php';
 Create a connection to github:
 
 ```php
-
 $accessToken = 'YOUR_GITHUB_ACCESS_TOKEN';
 $github = new \saiik\Github($accessToken);
+```
+
+### Disable warning message for remaining api calls
+
+```php
+$accessToken = 'YOUR_GITHUB_ACCESS_TOKEN';
+$github = new \saiik\Github($accessToken, false);
 ```
 
 # Documentation
