@@ -1,10 +1,16 @@
 ## Get API rate limit
 ```php
+/**
+ * @return array
+ */
 $github->getRateLimit();
 ```
 
 ## Get .gitignore templates
 ```php
+/**
+ * @return array
+ */
 $github->getGitIgnoreTemplates();
 ```
 
@@ -28,10 +34,16 @@ $github->parseMarkdown($markdown);
 
 ## Get Github meta data
 ```php
+/**
+ * @return \stdObject
+ */
 $github->getMeta();
 ```
 
 ## Get Github emojis
 ```php
+/**
+ * @return \stdObject
+ */
 $github->getEmojis();
 ```
