@@ -1,3 +1,5 @@
+# Github API Wrapper - Organizations
+
 ## Get my organizations
 ```php
 /**
@@ -61,3 +63,5 @@ $github->deleteMember($organization, $member);
  */
 $github->getOrganizationTeams($organization);
 ```
+
+## Membership is in development
