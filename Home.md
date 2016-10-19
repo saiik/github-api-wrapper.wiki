@@ -1,5 +1,29 @@
 Welcome to the github-api-wrapper wiki!
 
+## Installation
+
+Install with composer, run:
+
+```php
+composer require saiik/github-api-wrapper
+```
+
+Include autoload file into your project:
+
+```php
+require_once 'vendor/autoload.php';
+```
+
+Create a connection to github:
+
+```php
+
+$accessToken = 'YOUR_GITHUB_ACCESS_TOKEN';
+$github = new \saiik\Github($accessToken);
+```
+
+# Documentation
+
 ## Repositories
 [Repositories](https://github.com/saiik/github-api-wrapper/wiki/Repositories)
 ## Misc
