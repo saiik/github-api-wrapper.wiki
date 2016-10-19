@@ -12,7 +12,7 @@ $github->getMyOrganizations()
  * @param string $username
  * @return array<\stdClass>
  */
-$github->getUserOrganizations('username);
+$github->getUserOrganizations('username');
 ```
 
 ## Get an organization
