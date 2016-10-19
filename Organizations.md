@@ -1,5 +1,3 @@
-# Github API Wrapper - Organizations
-
 ## Get my organizations
 ```php
 /**
