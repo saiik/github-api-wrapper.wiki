@@ -14,3 +14,38 @@ $github->getUser();
  */
 $github->getUser($username);
 ```
+
+## Update my user profile
+```php
+/**
+ * @param array $data
+ * @return array
+ */
+$github->updateMe($data);
+```
+
+## List all my public emails
+```php
+/**
+ * @return array<\stdClass>
+ */
+$github->listMyEmails();
+```
+
+## Add email address (one or more)
+```php
+/**
+ * @param aray $data
+ * @return boolean
+ */
+$github->addEmailAddress($data);
+```
+
+## Delete email address (one or more)
+```php
+/**
+ * @param aray $data
+ * @return boolean
+ */
+$github->deleteEmailAddress($data);
+```
