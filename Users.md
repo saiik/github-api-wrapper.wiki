@@ -38,7 +38,10 @@ $github->listMyEmails();
  * @param aray $data
  * @return boolean
  */
-$github->addEmailAddress($data);
+$github->addEmailAddress([
+      'test@test.de',
+      'test@bob.com'
+]);
 ```
 
 ## Delete email address (one or more)
@@ -47,5 +50,8 @@ $github->addEmailAddress($data);
  * @param aray $data
  * @return boolean
  */
-$github->deleteEmailAddress($data);
+$github->deleteEmailAddress([
+      'test@test.de',
+      'test@bob.com'
+]);
 ```
