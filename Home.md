@@ -38,3 +38,7 @@ $github = new \saiik\Github($accessToken, false);
 [Organizations](https://github.com/saiik/github-api-wrapper/wiki/Organizations)
 ## Teams
 [Teams](https://github.com/saiik/github-api-wrapper/wiki/Teams)
+
+## Information
+
+I wont support the endpoints, where you can get all users for example.
