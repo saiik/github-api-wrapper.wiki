@@ -18,7 +18,7 @@ $github->getGitIgnoreTemplates();
 ```php
 /**
  * @param string $templateName
- * @return \stdObject
+ * @return \stdClass
  */
 $github->getGitIgnoreTemplate('C');
 ```
@@ -35,7 +35,7 @@ $github->parseMarkdown($markdown);
 ## Get Github meta data
 ```php
 /**
- * @return \stdObject
+ * @return \stdClass
  */
 $github->getMeta();
 ```
@@ -43,7 +43,7 @@ $github->getMeta();
 ## Get Github emojis
 ```php
 /**
- * @return \stdObject
+ * @return \stdClass
  */
 $github->getEmojis();
 ```
