@@ -55,3 +55,19 @@ $github->deleteEmailAddress([
       'test@bob.com'
 ]);
 ```
+
+## List my followers
+```php
+/**
+ * @return array<\stdClass>
+ */
+$github->listMyFollowers();
+```
+
+## List user which i follow
+```php
+/**
+ * @return array<\stdClass>
+ */
+$github->listMeFollowing();
+```
