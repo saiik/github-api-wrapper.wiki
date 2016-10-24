@@ -71,3 +71,86 @@ $github->listMyFollowers();
  */
 $github->listMeFollowing();
 ```
+
+## List user followers
+```php
+/**
+ * @param string $user
+ * @return array<\stdClass>
+ */
+$github->listUserFollowers($user);
+```
+
+## List user following
+```php
+/**
+ * @param string $user
+ * @return array<\stdClass>
+ */
+$github->listUserFollowing($user);
+```
+
+## list my public ssh keys
+```php
+$github->listMyPublicSSHKeys();
+```
+
+## List user public ssh keys
+```php
+$github->listUserPublicSSHKeys($user);
+```
+
+## Get one public ssh key
+```php
+$github->getOnePublicSSHKey($id);
+```
+
+## Create one ssh key
+```php
+$github->createSSHKey($title, $key);
+```
+
+## Delete one ssh key
+```php
+$github->deleteSSHKey($id);
+```
+
+## List my GPG Keys
+```php
+$github->listMyGPGKeys();
+```
+
+## Get one GPG key
+```php
+$github->getOneGPGKey();
+```
+
+## Create one GPG Key
+```php
+$github->createOneGPGKey($key);
+```
+
+## Delete on GPG Key
+```php
+$github->deleteOneGPGKey($id);
+```
+
+## Check if I'm following someone
+```php
+$github->meFollowing($someone);
+```
+
+## Check if a user follows someone
+```php
+$github->userFollowing($user, $someone);
+```
+
+## Follow a user
+```php
+$github->followUser($user);
+```
+
+## Unfollow a user
+```php
+$github->unFollowUser($user);
+```
