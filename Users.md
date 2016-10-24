@@ -152,5 +152,5 @@ $github->followUser($user);
 
 ## Unfollow a user
 ```php
-$github->unFollowUser($user);
+$github->unfollowUser($user);
 ```
